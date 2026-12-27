@@ -1,0 +1,390 @@
+{
+  "generatedAt": "2026-12-27T14:28:34.954Z",
+  "targetEngine": "Godot 4.3 Mobile",
+  "totalAssets": 14,
+  "assets": [
+    {
+      "id": "sk_a4e58b09ce48444ca6164834c310880d",
+      "queryId": "q_4",
+      "name": "1976 Toyota Land Cruiser FJ40",
+      "author": "tonielpro520",
+      "source": "sketchfab",
+      "uid": "a4e58b09ce48444ca6164834c310880d",
+      "fallbackUids": [
+        "cbcbd901e8874205b5be294fa3dd3df2",
+        "3dfcd7904cdb4e52afa3ce59fa59e1a5",
+        "194b33a136f947b8aec574936aa8681e"
+      ],
+      "vertexCount": 96681,
+      "faceCount": 177769,
+      "viewerUrl": "https://sketchfab.com/3d-models/none-a4e58b09ce48444ca6164834c310880d",
+      "thumbnailUrl": "https://media.sketchfab.com/models/a4e58b09ce48444ca6164834c310880d/thumbnails/bf7cb5bb6e3f46d48005187a7be2149c/ec0f310299a84fdba897c982290af85e.jpeg",
+      "downloadable": true,
+      "targetResPath": "res://assets/models/toyota_land_5.glb",
+      "boundingBoxMeters": {
+        "x": 2,
+        "y": 1.8,
+        "z": 5.2
+      },
+      "normalizedScale": 1,
+      "license": "CC Attribution"
+    },
+    {
+      "id": "sk_91b5815c64eb43b0a88f6fdb9df774e4",
+      "queryId": "q_0",
+      "name": "Toyota Land Cruiser",
+      "author": "Renafox",
+      "source": "sketchfab",
+      "uid": "91b5815c64eb43b0a88f6fdb9df774e4",
+      "fallbackUids": [
+        "cbcbd901e8874205b5be294fa3dd3df2",
+        "3dfcd7904cdb4e52afa3ce59fa59e1a5",
+        "194b33a136f947b8aec574936aa8681e",
+        "a4e58b09ce48444ca6164834c310880d"
+      ],
+      "vertexCount": 2388,
+      "faceCount": 4398,
+      "viewerUrl": "https://sketchfab.com/3d-models/none-91b5815c64eb43b0a88f6fdb9df774e4",
+      "thumbnailUrl": "https://media.sketchfab.com/models/91b5815c64eb43b0a88f6fdb9df774e4/thumbnails/72d9fce2da794a23ba37b5fcd813139a/1024x576.jpeg",
+      "downloadable": true,
+      "targetResPath": "res://assets/models/toyota_land_1.glb",
+      "boundingBoxMeters": {
+        "x": 2,
+        "y": 1.8,
+        "z": 5.2
+      },
+      "normalizedScale": 1,
+      "license": "CC Attribution-NonCommercial"
+    },
+    {
+      "id": "sk_3dfcd7904cdb4e52afa3ce59fa59e1a5",
+      "queryId": "q_2",
+      "name": "2022 Toyota Land Cruiser 300 VX.R",
+      "author": "Ddiaz Design",
+      "source": "sketchfab",
+      "uid": "3dfcd7904cdb4e52afa3ce59fa59e1a5",
+      "vertexCount": 237524,
+      "faceCount": 408529,
+      "viewerUrl": "https://sketchfab.com/3d-models/none-3dfcd7904cdb4e52afa3ce59fa59e1a5",
+      "thumbnailUrl": "https://media.sketchfab.com/models/3dfcd7904cdb4e52afa3ce59fa59e1a5/thumbnails/2e01405aa778487dbc156a5154edcb18/81ac483ad3e2447a8954e99b3c0ff298.jpeg",
+      "downloadable": true,
+      "targetResPath": "res://assets/models/toyota_land_3.glb",
+      "boundingBoxMeters": {
+        "x": 2,
+        "y": 1.8,
+        "z": 4.2
+      },
+      "normalizedScale": 1,
+      "license": "CC Attribution-NonCommercial-ShareAlike"
+    },
+    {
+      "id": "sk_9c31e236779c4a52b83f9acb1b23fd0e",
+      "queryId": "map_city_large",
+      "name": "extreme car driving simulator - 1.0 map",
+      "author": "amogusstrikesback2",
+      "source": "sketchfab",
+      "uid": "9c31e236779c4a52b83f9acb1b23fd0e",
+      "fallbackUids": [
+        "00c4aa34478b492bafa37bd198587d14",
+        "3fafd2e8275c457382fe497fcdf1c789",
+        "2afcafcc677843ffbfb75bc6609425b0"
+      ],
+      "vertexCount": 94186,
+      "faceCount": 142508,
+      "viewerUrl": "https://sketchfab.com/3d-models/none-9c31e236779c4a52b83f9acb1b23fd0e",
+      "embedUrl": "https://sketchfab.com/models/9c31e236779c4a52b83f9acb1b23fd0e/embed?autostart=0&ui_theme=dark",
+      "thumbnailUrl": "https://media.sketchfab.com/models/9c31e236779c4a52b83f9acb1b23fd0e/thumbnails/eeafb7962108481e8fc57bcc8e7ec9fb/ed051f3fd78f4b2a94109a9f6e251f04.jpeg",
+      "downloadable": true,
+      "targetResPath": "res://assets/models/map_city_large.glb",
+      "boundingBoxMeters": {
+        "x": 110,
+        "y": 100,
+        "z": 180
+      },
+      "normalizedScale": 1,
+      "license": "CC Attribution",
+      "category": "environment",
+      "isCrowdCharacter": false
+    },
+    {
+      "id": "sk_c3e4135e26ed4593a4eb260f35a7fdc3",
+      "queryId": "char_male_driver",
+      "name": "male character #2",
+      "author": "BELAZ",
+      "source": "sketchfab",
+      "uid": "c3e4135e26ed4593a4eb260f35a7fdc3",
+      "fallbackUids": [
+        "774ca00136b94d359e7d3ba425a5c57a",
+        "a311adcb82a3457db16a548a8d261114",
+        "75b20391e6ae4527906982e837e0713e"
+      ],
+      "vertexCount": 8406,
+      "faceCount": 16567,
+      "viewerUrl": "https://sketchfab.com/3d-models/none-c3e4135e26ed4593a4eb260f35a7fdc3",
+      "embedUrl": "https://sketchfab.com/models/c3e4135e26ed4593a4eb260f35a7fdc3/embed?autostart=0&ui_theme=dark",
+      "thumbnailUrl": "https://media.sketchfab.com/models/c3e4135e26ed4593a4eb260f35a7fdc3/thumbnails/0e6694608fa34557b904d9bb5611ca00/d5def45094cb4ebb8c06cd6e26e1f7a2.jpeg",
+      "downloadable": true,
+      "targetResPath": "res://assets/models/char_male_driver.glb",
+      "boundingBoxMeters": {
+        "x": 1.98,
+        "y": 1.8,
+        "z": 3.24
+      },
+      "normalizedScale": 1,
+      "license": "CC Attribution",
+      "category": "character",
+      "isCrowdCharacter": true
+    },
+    {
+      "id": "sk_npc_b6f6740f883b4749abac47af0045a9dd",
+      "queryId": "npc_merchant",
+      "name": "Business Man - Low Polygon game character",
+      "author": "manoeldarochadeoliveira",
+      "source": "sketchfab",
+      "uid": "b6f6740f883b4749abac47af0045a9dd",
+      "fallbackUids": [
+        "d7fce8c207d14ae9b75f987d8561a02e"
+      ],
+      "vertexCount": 2414,
+      "faceCount": 4574,
+      "viewerUrl": "https://sketchfab.com/3d-models/none-b6f6740f883b4749abac47af0045a9dd",
+      "embedUrl": "https://sketchfab.com/models/b6f6740f883b4749abac47af0045a9dd/embed?autostart=0&ui_theme=dark",
+      "thumbnailUrl": "https://media.sketchfab.com/models/b6f6740f883b4749abac47af0045a9dd/thumbnails/17a52598eada4b19ba294e880f0f25f8/21627bb232ef4fc58d0710caf5fe86d3.jpeg",
+      "downloadable": true,
+      "targetResPath": "res://assets/models/characters/npc_merchant_2.glb",
+      "boundingBoxMeters": {
+        "x": 0.65,
+        "y": 1.78,
+        "z": 0.5
+      },
+      "normalizedScale": 1,
+      "license": "CC Attribution",
+      "category": "character",
+      "isCrowdCharacter": true
+    },
+    {
+      "id": "sk_npc_05d9dd5bdddd4157bd46dc179781ee6e",
+      "queryId": "npc_civilian_m1",
+      "name": "Casual Man Character",
+      "author": "Bogdan Strielecki",
+      "source": "sketchfab",
+      "uid": "05d9dd5bdddd4157bd46dc179781ee6e",
+      "fallbackUids": [
+        "fe7de2e1fbb642c9aebb7c3f698bec5e",
+        "bfbb95c3cb2b4e89a20d3d201b05045f"
+      ],
+      "vertexCount": 5567,
+      "faceCount": 10962,
+      "viewerUrl": "https://sketchfab.com/3d-models/none-05d9dd5bdddd4157bd46dc179781ee6e",
+      "embedUrl": "https://sketchfab.com/models/05d9dd5bdddd4157bd46dc179781ee6e/embed?autostart=0&ui_theme=dark",
+      "thumbnailUrl": "https://media.sketchfab.com/models/05d9dd5bdddd4157bd46dc179781ee6e/thumbnails/913163e3fe10471c8bf6add4a553052f/0f478917844e47b2b52a1fd20d6d0c07.jpeg",
+      "downloadable": true,
+      "targetResPath": "res://assets/models/characters/npc_civilian_m1_3.glb",
+      "boundingBoxMeters": {
+        "x": 0.65,
+        "y": 1.78,
+        "z": 0.5
+      },
+      "normalizedScale": 1,
+      "license": "CC Attribution",
+      "category": "character",
+      "isCrowdCharacter": true
+    },
+    {
+      "id": "sk_npc_e65ad3b141bd4a2097543eece56cc6c8",
+      "queryId": "npc_civilian_m2",
+      "name": "Arab man",
+      "author": "Dr Nor Hafizah Adnan",
+      "source": "sketchfab",
+      "uid": "e65ad3b141bd4a2097543eece56cc6c8",
+      "fallbackUids": [],
+      "vertexCount": 207468,
+      "faceCount": 416061,
+      "viewerUrl": "https://sketchfab.com/3d-models/none-e65ad3b141bd4a2097543eece56cc6c8",
+      "embedUrl": "https://sketchfab.com/models/e65ad3b141bd4a2097543eece56cc6c8/embed?autostart=0&ui_theme=dark",
+      "thumbnailUrl": "https://media.sketchfab.com/models/e65ad3b141bd4a2097543eece56cc6c8/thumbnails/531474b918094f2e958d3cd13b6406db/186a98e8febf447cb48930671f105ccf.jpeg",
+      "downloadable": true,
+      "targetResPath": "res://assets/models/characters/npc_civilian_m2_4.glb",
+      "boundingBoxMeters": {
+        "x": 0.65,
+        "y": 1.78,
+        "z": 0.5
+      },
+      "normalizedScale": 1,
+      "license": "CC Attribution",
+      "category": "character",
+      "isCrowdCharacter": true
+    },
+    {
+      "id": "sk_npc_850593a8c7114c188395ba1849a66eb9",
+      "queryId": "npc_soldier",
+      "name": "Soldier Full Tactical Gear (LowPolyGameReady)",
+      "author": "DanlyVostok",
+      "source": "sketchfab",
+      "uid": "850593a8c7114c188395ba1849a66eb9",
+      "fallbackUids": [
+        "ca2962e93f984443bea22807970df6b2",
+        "3d7944fea17b494abf220cc11ddabfd1"
+      ],
+      "vertexCount": 42695,
+      "faceCount": 84158,
+      "viewerUrl": "https://sketchfab.com/3d-models/none-850593a8c7114c188395ba1849a66eb9",
+      "embedUrl": "https://sketchfab.com/models/850593a8c7114c188395ba1849a66eb9/embed?autostart=0&ui_theme=dark",
+      "thumbnailUrl": "https://media.sketchfab.com/models/850593a8c7114c188395ba1849a66eb9/thumbnails/4c06bfa231c84e209668c7217515059f/14907c9b261d410794920dd5f741860b.jpeg",
+      "downloadable": true,
+      "targetResPath": "res://assets/models/characters/npc_soldier_5.glb",
+      "boundingBoxMeters": {
+        "x": 0.65,
+        "y": 1.78,
+        "z": 0.5
+      },
+      "normalizedScale": 1,
+      "license": "CC Attribution",
+      "category": "character",
+      "isCrowdCharacter": true
+    },
+    {
+      "id": "sk_npc_9075b0deb11b40bca7f5ce8a8e7b63cb",
+      "queryId": "npc_worker",
+      "name": "Construction Worker",
+      "author": "katelaruine",
+      "source": "sketchfab",
+      "uid": "9075b0deb11b40bca7f5ce8a8e7b63cb",
+      "fallbackUids": [
+        "6a1f950e54ca4715a49dfcdc79ccc4c7",
+        "abdd1b39593e40b1993d84ed003c605d"
+      ],
+      "vertexCount": 13695,
+      "faceCount": 26766,
+      "viewerUrl": "https://sketchfab.com/3d-models/none-9075b0deb11b40bca7f5ce8a8e7b63cb",
+      "embedUrl": "https://sketchfab.com/models/9075b0deb11b40bca7f5ce8a8e7b63cb/embed?autostart=0&ui_theme=dark",
+      "thumbnailUrl": "https://media.sketchfab.com/models/9075b0deb11b40bca7f5ce8a8e7b63cb/thumbnails/282a6f9cef13428dbf9fb0a1d1680113/12ebf14354fe4584a11ddbc8a915c456.jpeg",
+      "downloadable": true,
+      "targetResPath": "res://assets/models/characters/npc_worker_6.glb",
+      "boundingBoxMeters": {
+        "x": 0.65,
+        "y": 1.78,
+        "z": 0.5
+      },
+      "normalizedScale": 1,
+      "license": "CC Attribution",
+      "category": "character",
+      "isCrowdCharacter": true
+    },
+    {
+      "id": "sk_npc_48902da4e3f8494b80e349a3cb819385",
+      "queryId": "npc_civilian_f1",
+      "name": "Casual NPC Woman | Free Low-Poly 3D Model",
+      "author": "Stan",
+      "source": "sketchfab",
+      "uid": "48902da4e3f8494b80e349a3cb819385",
+      "fallbackUids": [
+        "4c32c738e0074637beac26bbe670aca3",
+        "600d4d4aa71c4181b2567a3605ce8c57"
+      ],
+      "vertexCount": 3553,
+      "faceCount": 6498,
+      "viewerUrl": "https://sketchfab.com/3d-models/none-48902da4e3f8494b80e349a3cb819385",
+      "embedUrl": "https://sketchfab.com/models/48902da4e3f8494b80e349a3cb819385/embed?autostart=0&ui_theme=dark",
+      "thumbnailUrl": "https://media.sketchfab.com/models/48902da4e3f8494b80e349a3cb819385/thumbnails/526dc55dc5dc42f7a1315fdc69328952/cc79af6b9c6044da8cfd4604c28add1d.jpeg",
+      "downloadable": true,
+      "targetResPath": "res://assets/models/characters/npc_civilian_f1_7.glb",
+      "boundingBoxMeters": {
+        "x": 0.65,
+        "y": 1.78,
+        "z": 0.5
+      },
+      "normalizedScale": 1,
+      "license": "CC Attribution",
+      "category": "character",
+      "isCrowdCharacter": true
+    },
+    {
+      "id": "sk_d05c8ffb6ec64a7184c4b673e21f7224",
+      "queryId": "core_palm_tree",
+      "name": "Realistic Palm Tree 2 Free",
+      "author": "Next Spring",
+      "source": "sketchfab",
+      "uid": "d05c8ffb6ec64a7184c4b673e21f7224",
+      "fallbackUids": [
+        "39052ea764c945858449e699318efa53",
+        "e9555d51399a408abff3f373c00e17ea",
+        "7075afbfe4444606ab9f4984d08e76c4"
+      ],
+      "vertexCount": 25572,
+      "faceCount": 60764,
+      "viewerUrl": "https://sketchfab.com/3d-models/none-d05c8ffb6ec64a7184c4b673e21f7224",
+      "embedUrl": "https://sketchfab.com/models/d05c8ffb6ec64a7184c4b673e21f7224/embed?autostart=0&ui_theme=dark",
+      "thumbnailUrl": "https://media.sketchfab.com/models/d05c8ffb6ec64a7184c4b673e21f7224/thumbnails/26327486202e4f148942bed5cd9b90c6/0e5992d7298447ce9279e8dc67b13bb1.jpeg",
+      "downloadable": true,
+      "targetResPath": "res://assets/models/world_tree.glb",
+      "boundingBoxMeters": {
+        "x": 7.04,
+        "y": 6.4,
+        "z": 11.52
+      },
+      "normalizedScale": 1,
+      "license": "CC Attribution",
+      "category": "environment",
+      "isCrowdCharacter": false
+    },
+    {
+      "id": "sk_7bdb028ee24e473c9c44f0aefdf1641e",
+      "queryId": "prop_garage_tools",
+      "name": "Tool Chest",
+      "author": "Fredrik Johansen",
+      "source": "sketchfab",
+      "uid": "7bdb028ee24e473c9c44f0aefdf1641e",
+      "fallbackUids": [
+        "42e680a0171246f8854918ac03e4c33c",
+        "16ceecf05f3e453e96c050f4c43f86b5",
+        "cf3bd23b018148ccad43574114571268"
+      ],
+      "vertexCount": 15371,
+      "faceCount": 30896,
+      "viewerUrl": "https://sketchfab.com/3d-models/none-7bdb028ee24e473c9c44f0aefdf1641e",
+      "embedUrl": "https://sketchfab.com/models/7bdb028ee24e473c9c44f0aefdf1641e/embed?autostart=0&ui_theme=dark",
+      "thumbnailUrl": "https://media.sketchfab.com/models/7bdb028ee24e473c9c44f0aefdf1641e/thumbnails/013380216afa4343bee6411676371f98/1368d97e3a7c4fe389734295ff12cf81.jpeg",
+      "downloadable": true,
+      "targetResPath": "res://assets/models/prop_garage_tools.glb",
+      "boundingBoxMeters": {
+        "x": 2.75,
+        "y": 2.5,
+        "z": 4.5
+      },
+      "normalizedScale": 1,
+      "license": "CC Attribution",
+      "category": "prop",
+      "isCrowdCharacter": false
+    },
+    {
+      "id": "sk_52772448c62348e0a4951b51758d5587",
+      "queryId": "core_building_house",
+      "name": "Autumn House",
+      "author": "Zhenya",
+      "source": "sketchfab",
+      "uid": "52772448c62348e0a4951b51758d5587",
+      "fallbackUids": [
+        "a972a15421a942429f1279824e00c042",
+        "52429e4ef7bf4deda1309364a2cda86f",
+        "48186aa36d644ad296f135035d0d9aad"
+      ],
+      "vertexCount": 6813,
+      "faceCount": 7991,
+      "viewerUrl": "https://sketchfab.com/3d-models/none-52772448c62348e0a4951b51758d5587",
+      "embedUrl": "https://sketchfab.com/models/52772448c62348e0a4951b51758d5587/embed?autostart=0&ui_theme=dark",
+      "thumbnailUrl": "https://media.sketchfab.com/models/52772448c62348e0a4951b51758d5587/thumbnails/167e0dc787314ccdb027fe9136b42848/466b290c63ec438e97b25209f74581b7.jpeg",
+      "downloadable": true,
+      "targetResPath": "res://assets/models/world_building.glb",
+      "boundingBoxMeters": {
+        "x": 6.82,
+        "y": 6.2,
+        "z": 11.16
+      },
+      "normalizedScale": 1,
+      "license": "CC Attribution",
+      "category": "environment",
+      "isCrowdCharacter": false
+    }
+  ]
+}
